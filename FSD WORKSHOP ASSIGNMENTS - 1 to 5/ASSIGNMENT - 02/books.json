@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Godan",
+    "author": "Premchand",
+    "year": 1936,
+    "copies": 4
+  },
+  {
+    "id": 2,
+    "title": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam",
+    "year": 1999,
+    "copies": 6
+  },
+  {
+    "id": 3,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "year": 2008,
+    "copies": 2
+  }
+]

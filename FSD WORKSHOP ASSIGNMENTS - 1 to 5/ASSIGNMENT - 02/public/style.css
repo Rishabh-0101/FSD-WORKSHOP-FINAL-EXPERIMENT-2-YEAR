@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #eef1f6; color: #1c2541; }
+header { background: #1c2541; color: #fff; padding: 24px 5%; border-bottom: 8px solid #e0a100; }
+h1, h2, h3 { font-family: Georgia, serif; margin: 0; }
+main { display: grid; grid-template-columns: 300px 1fr; gap: 28px; padding: 28px 5%; align-items: start; }
+form { background: #fff; padding: 20px; border-radius: 8px; display: grid; gap: 12px; }
+label { display: grid; gap: 4px; font-size: 14px; }
+input { padding: 10px; border: 1px solid #aab3c5; border-radius: 4px; width: 100%; font: inherit; }
+button { padding: 9px 14px; border: 0; border-radius: 4px; background: #1c2541; color: #fff; cursor: pointer; }
+button.delete { background: #a4243b; }
+#shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; margin-top: 16px; }
+.book { background: #fff; border-left: 12px solid #2a6f6b; padding: 16px; border-radius: 3px 8px 8px 3px; overflow-wrap: anywhere; }
+.book:nth-child(3n+2) { border-color: #a4243b; }
+.book:nth-child(3n) { border-color: #e0a100; }
+.book button { margin-right: 6px; }
+@media (max-width: 700px) { main { grid-template-columns: 1fr; } }
